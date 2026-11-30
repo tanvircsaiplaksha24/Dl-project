@@ -1,0 +1,107 @@
+{
+  "target_column": "workloads",
+  "target_classes": [
+    "low",
+    "high",
+    "medium"
+  ],
+  "total_csv_files": 77,
+  "total_windows": 233525,
+  "total_subjects": 21,
+  "total_features": 210,
+  "window_seconds": 10,
+  "step_seconds": 3,
+  "train_subjects": [
+    "P30",
+    "P24",
+    "P3",
+    "P9",
+    "P27",
+    "P29",
+    "P21",
+    "P2",
+    "P23",
+    "P15",
+    "P10",
+    "P5",
+    "P19",
+    "P26",
+    "P7"
+  ],
+  "validation_subjects": [
+    "P14",
+    "P17",
+    "P6"
+  ],
+  "test_subjects": [
+    "P11",
+    "P28",
+    "P22"
+  ],
+  "modalities": {
+    "EEG": [
+      "emotiv_eeg_AF3_data",
+      "emotiv_eeg_T7_data",
+      "emotiv_eeg_Pz_data",
+      "emotiv_eeg_T8_data",
+      "emotiv_eeg_AF4_data"
+    ],
+    "BVP_PPG": [
+      "e4_bvp_data"
+    ],
+    "GSR": [
+      "e4_gsr_data"
+    ],
+    "HR": [
+      "e4_hr_data"
+    ],
+    "IBI": [
+      "e4_ibi_data"
+    ],
+    "BEHAVIOR": [
+      "leftEAR",
+      "rightEAR",
+      "EAR",
+      "behaviroal_AU_X",
+      "behaviroal_AU_Y"
+    ],
+    "EEG_POWER": [
+      "emotiv_pow_Pz_alpha_data",
+      "emotiv_pow_T7_theta_data",
+      "emotiv_pow_T8_betaH_data",
+      "emotiv_pow_AF4_theta_data",
+      "emotiv_pow_T8_theta_data",
+      "emotiv_pow_data",
+      "emotiv_pow_T8_alpha_data",
+      "emotiv_pow_AF3_betaL_data",
+      "emotiv_pow_T8_gamma_data",
+      "emotiv_pow_AF3_theta_data",
+      "emotiv_pow_T8_betaL_data",
+      "emotiv_pow_AF4_betaL_data",
+      "emotiv_pow_Pz_betaL_data",
+      "emotiv_pow_T7_alpha_data",
+      "emotiv_pow_T7_betaL_data",
+      "emotiv_pow_Pz_betaH_data",
+      "emotiv_pow_AF3_alpha_data",
+      "emotiv_pow_AF3_betaH_data",
+      "emotiv_pow_Pz_theta_data",
+      "emotiv_pow_AF4_betaH_data",
+      "emotiv_pow_AF3_gamma_data",
+      "emotiv_pow_T7_gamma_data",
+      "emotiv_pow_AF4_alpha_data",
+      "emotiv_pow_T7_betaH_data",
+      "emotiv_pow_Pz_gamma_data",
+      "emotiv_pow_AF4_gamma_data"
+    ],
+    "EMOTIV_METRICS": [
+      "emotiv_met_Interest_Affinity_data",
+      "emotiv_met_data",
+      "emotiv_met_Relaxation_data",
+      "emotiv_met_Excitement_data",
+      "emotiv_met_Engagement_data",
+      "emotiv_met_Long_term_excitement_data",
+      "emotiv_met_Focus_data",
+      "emotiv_met_Stress_Frustration_data"
+    ]
+  }
+}
